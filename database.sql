@@ -1,6 +1,6 @@
     -- Create the database if it doesn't exist
-    CREATE DATABASE IF NOT EXISTS lost_and_found_db;
-    USE lost_and_found_db;
+    CREATE DATABASE IF NOT EXISTS lost_found;
+    USE lost_found;
 
     -- USERS Table
     CREATE TABLE IF NOT EXISTS users (
